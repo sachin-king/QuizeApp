@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">QuizeApp</string>
+    <string name="start">Start</string>
+    <string name="quize_image">Quize Image</string>
+    <string name="_0_9">0/9</string>
+    <string name="Start">START</string>
+    <string name="result">Result</string>
+    <string name="hey_congratulations">Hey congratulations!</string>
+    <string name="tropy_image">Tropy image</string>
+    <string name="score_text">Your score is %1$d out of %2$d</string>
+
+</resources>
